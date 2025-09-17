@@ -1,0 +1,3 @@
+[submodule "external/universal-pokemon-randomizer-zx"]
+	path = external/universal-pokemon-randomizer-zx
+	url = https://github.com/Ajarmar/universal-pokemon-randomizer-zx/
